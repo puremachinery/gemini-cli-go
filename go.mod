@@ -3,7 +3,7 @@ module github.com/puremachinery/gemini-cli-go
 go 1.26.10
 
 require (
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/ergochat/readline v0.1.3
 	github.com/tailscale/hujson v0.0.0-20250605163823-992244df8c5a
 	golang.org/x/net v0.61.0
